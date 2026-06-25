@@ -1,0 +1,12 @@
+fraud_project:
+  outputs:
+    dev:
+      type: postgres
+      host: fraud_postgres
+      user: fraud_user
+      password: fraud_pass
+      port: 5432
+      dbname: fraud_db
+      schema: public
+      threads: 4
+  target: dev
